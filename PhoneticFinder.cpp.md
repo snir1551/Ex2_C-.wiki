@@ -7,5 +7,11 @@ the phoneticFinder.cpp file that executes the functions
                   map replacement
                   if the function found match so return: true, else return: false
 
-2. find:
+2. find: 
+       get two variables(text of the user, the word of the use) return string
+       The function searches all text subtitles and checks for a match (use the are_words_equal)
+       If found match between sub-text to the word of the user return true
+       if not found match between sub-text to the word of the user return invalid_argument(exception)
+       and if the user try to find emepty word return invalid_argument(exception)
+         
        
